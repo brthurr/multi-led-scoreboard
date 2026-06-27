@@ -1,0 +1,65 @@
+{
+  "hardware": {
+    "emulator": true,
+    "rows": 32,
+    "cols": 64,
+    "chain_length": 4,
+    "parallel": 1,
+    "hardware_mapping": "adafruit-hat",
+    "gpio_slowdown": 2,
+    "pwm_bits": 11,
+    "brightness": 80,
+    "scan_mode": 1,
+    "pixel_mapper": ""
+  },
+  "leagues": {
+    "nhl": {
+      "enabled": true,
+      "favorite_teams": ["DAL"]
+    },
+    "mlb": {
+      "enabled": true,
+      "favorite_teams": ["TEX"]
+    },
+    "nfl": {
+      "enabled": true,
+      "favorite_teams": ["DAL"]
+    },
+    "nba": {
+      "enabled": false,
+      "favorite_teams": ["DAL"]
+    },
+    "ncaa": {
+      "enabled": false,
+      "favorite_teams": [],
+      "sports": ["football", "basketball"]
+    }
+  },
+  "rotation": {
+    "poll_interval_seconds": 30,
+    "scroll_speed_px_per_frame": 1,
+    "frame_delay_ms": 30,
+    "idle_after_seconds_no_live_games": 300
+  },
+  "location": {
+    "city": "Dallas, TX",
+    "latitude": 32.7767,
+    "longitude": -96.7970,
+    "timezone": "America/Chicago"
+  },
+  "weather": {
+    "enabled": true,
+    "provider": "openweathermap",
+    "api_key": "REPLACE_ME",
+    "units": "imperial"
+  },
+  "odds": {
+    "enabled": false,
+    "provider": "espn",
+    "api_key": "REPLACE_ME"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "scoreboard.log"
+  }
+}

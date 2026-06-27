@@ -1,0 +1,26 @@
+# local config (contains API keys)
+config/config.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# logs
+*.log
+
+# logo assets (not redistributable, populated locally per tools/fetch_logos.py)
+assets/logos/*/*.png
+assets/logos/*/*.jpg
+!assets/logos/*/.gitkeep
+
+# fonts (download separately, see assets/fonts/README.md)
+assets/fonts/*.bdf
+!assets/fonts/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
